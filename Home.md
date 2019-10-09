@@ -1,3 +1,4 @@
 #Welcome to the oscar-buddy wiki!
-[source location](users/hsyyu/repo-buddy/oscar)
+[source location](repo/oscar)
+[vscode](users/hsyyu/repo-buddy/oscar)
 
