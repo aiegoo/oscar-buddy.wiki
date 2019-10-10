@@ -1,6 +1,6 @@
-  [Home](https://github.com/aiegoo/oscar-buddy/wiki/Home) [by tonyleekorea](https://pf1.36io.co) [oscar](https:178.128.223.232/en-Gb/admin)
+  [Home](https://github.com/aiegoo/oscar-buddy/wiki/Home) [by tonyleekorea](https://pf1.36io.co) [oscar](https://178.128.223.232/en-Gb/admin)
   
-  <p align="center"><img src="tonyillustWyoga.svg" style="width: 40%; max-width: 50%;"></p>
+  <p align="center"><img src="images/tonyillustWyoga.svg" style="width: 40%; max-width: 50%;"></p>
 
   <details open>
   <summary>
