@@ -390,7 +390,7 @@ STATIC_ROOT = 'static/'
 ```
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/2.1/howto/static-files/
-
+```
 # Moving static assets to DigitalOcean Spaces as per:
 # https://www.digitalocean.com/community/tutorials/how-to-set-up-object-storage-with-django
 AWS_ACCESS_KEY_ID = 'your_spaces_access_key'
