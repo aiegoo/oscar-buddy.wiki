@@ -11,12 +11,7 @@
     <li> <a href="https://github.com/aiegoo/oscar-buddy/wiki/initial_app">initial app setup</a>
     <li> <a href="https://github.com/aiegoo/oscar-buddy/wiki/1importing_catalogue">1 importing catalogue</a>
     <li> <a href="https://github.com/aiegoo/oscar-buddy/wiki/2scalable_django_app_DO">2 scalable django app with DO</a>
-    <li> <a href="https://github.com/aiegoo/resume/wiki/4_virtenv"> 4 virtual environment</a>
-    <li> <a href="https://github.com/aiegoo/resume/wiki/5_Jupyter"> 5 jupyter notebook</a>
-    <li> <a href="https://github.com/aiegoo/resume/wiki/6_data_type"> 6 data types str</a>
-    <li><a href="https://github.com/aiegoo/resume/wiki/7_sequential_data">7 sequential data </a>
-    <li> <a href="https://github.com/aiegoo/resume/wiki/8_list_tuple">8 list && tuple </a>
-    <li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">9 if && command ts </a>
+    <li> <a href="https://github.com/aiegoo/oscar-buddy/wiki/3deploying_to_DO"> 3 deploying to a DO droplet</a>
     </ul>
   </details>
   <details>

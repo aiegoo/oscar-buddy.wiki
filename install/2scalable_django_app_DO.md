@@ -215,10 +215,10 @@ Type "help", "copyright", "credits" or "license" for more information.
 </code></pre>
 <p>Locate the <code>SECRET_KEY</code> variable and paste in the key you just generated:</p>
 <div class="code-label " title="~/django-polls/mysite/settings.py">~/django-polls/mysite/settings.py</div><pre class="code-pre "><code langs="">. . .
-
+```
 # SECURITY WARNING: keep the secret key used in production secret!
 SECRET_KEY = '<span class="highlight">your_secret_key_here</span>'
-
+```
 . . .
 </code></pre>
 <p>Save and close the file.</p>
