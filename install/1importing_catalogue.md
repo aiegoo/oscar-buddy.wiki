@@ -1,6 +1,6 @@
-=====================
-Importing a catalogue
-=====================
+===
+Importing a catalogue [source](http://alyalearningdjango.blogspot.com/2014/05/importing-catalogue-httpsgithubcomartsd.html)
+===
 
 Below is a rough outline of the procedure that you can use to import an existing catalogue of products into django-oscar database. It makes few assumptions, but don't let those to restrict you in any way, they are mostly there to show one of the possibles ways to do things.
 
@@ -225,3 +225,6 @@ demonstrate how one can proceed in a quick and dirty way with loading of catalog
                     price = price[1:]
                 rec.price_excl_tax = Decimal(price)
                 rec.save()
+
+> more reading
+> https://stackoverflow.com/questions/56659417/how-to-programatically-add-product-images-in-django-oscar
