@@ -10,32 +10,7 @@
   <hr class="dashed">
 
 <h3 class="post-title">How to Deploy a Django Application to Digital Ocean</h3>
-<ul class="post-meta">
-  <li>
-    <i class="fa fa-calendar"></i> Oct 14, 2016
-  </li>
-  <li>
-    <i class="fa fa-clock-o"></i>
-    10 minutes read
-  </li>
-  <li>
-    <i class="fa fa-comments"></i>
-    <a href="#disqus_thread" data-disqus-identifier="/tutorial/2016/10/14/how-to-deploy-to-digital-ocean">68 comments</a>
-  </li>
-  <li>
-    <i class="fa fa-eye"></i>
-    <span class="ga-page-views" data-ga-identifier="/tutorial/2016/10/14/how-to-deploy-to-digital-ocean.html">66,811</span> views
-  </li>
-  
-  
-</ul>
 
-  <div class="post-featured-image">
-    <img src="/media/2016/10/featured-do.jpg" alt="How to Deploy a Django Application to Digital Ocean" class="featured-image">
-    
-      <small>(Picture: <a href="https://www.pexels.com/photo/aerospace-engineering-exploration-launch-34521/" target="_blank">https://www.pexels.com/photo/aerospace-engineering-exploration-launch-34521/</a>)</small>
-    
-  </div>
 
  <article>
               <p>DigitalOcean is a Virtual Private Server (VPS) provider. In my opinion it’s a great service to get started. It’s cheap
@@ -49,8 +24,6 @@ it is the repository name suggestion GitHub gave.</p>
 
 <p>If you don’t have a DigitalOcean account yet, you can sign up using the link below and get $10 credit to get started:</p>
 
-<p><a href="https://m.do.co/c/074832454ff1" target="_blank" rel="nofollow">Get $10 free credit on DigitalOcean.</a> (Disclaimer: this is referral link, meaning you and me get credit.)</p>
-
 <p>Anyway! Let’s get started.</p>
 
 <hr>
@@ -59,29 +32,29 @@ it is the repository name suggestion GitHub gave.</p>
 
 <p>Pick the <strong>Ubuntu 16.04.1</strong> distribution:</p>
 
-<p><img src="/media/2016/10/do1.png" alt="Digital Ocean"></p>
+<p><img src="images/do1.png" alt="Digital Ocean"></p>
 
 <p>Select the size of the Droplet (cloud server):</p>
 
-<p><img src="/media/2016/10/do2.png" alt="Digital Ocean"></p>
+<p><img src="images/do2.png" alt="Digital Ocean"></p>
 
 <p>Select the region you want to deploy:</p>
 
-<p><img src="/media/2016/10/do3.png" alt="Digital Ocean"></p>
+<p><img src="images/do3.png" alt="Digital Ocean"></p>
 
 <p>Finally pick a name for the Droplet:</p>
 
-<p><img src="/media/2016/10/do4.png" alt="Digital Ocean"></p>
+<p><img src="images/do4.png" alt="Digital Ocean"></p>
 
 <p>And click on <strong>Create</strong>. After that you will see the recently created droplet in your profile:</p>
 
-<p><img src="/media/2016/10/do5.png" alt="Digital Ocean"></p>
+<p><img src="images/do5.png" alt="Digital Ocean"></p>
 
 <p>You will receive the root password via email. Now pick the <strong>IP Address</strong> and ssh into the server:</p>
 
 <figure class="highlight"><pre><code class="language-bash" data-lang="bash">ssh root@107.170.28.172</code></pre></figure>
 
-<p><img src="/media/2016/10/ssh.png" alt="SSH"></p>
+<p><img src="images/ssh.png" alt="SSH"></p>
 
 <p>You will be asked to change the root password upon the first login.</p>
 
@@ -90,7 +63,7 @@ it is the repository name suggestion GitHub gave.</p>
 
 <p>Also if you prefer, you can use the Digital Ocean’s console:</p>
 
-<p><img src="/media/2016/10/do-console.png" alt="Digital Ocean Console"></p>
+<p><img src="images/do-console.png" alt="Digital Ocean Console"></p>
 
 <hr>
 
@@ -260,7 +233,7 @@ settings.py file for the sake of simplicity. The focus of this tutorial is on th
 
 <p>Access the IP Address of your server using port 8000. In my case, <strong>107.170.28.172:8000</strong>.</p>
 
-<p><img src="/media/2016/10/urban-train.png" alt="Test Deployment"></p>
+<p><img src="images/urban-train.png" alt="Test Deployment"></p>
 
 <p>This is just a test. We won’t be using the <code class="highlighter-rouge">runserver</code> to run our application. We will be using a proper application
 server to securely serve our application.</p>
@@ -495,19 +468,19 @@ several Django applications deployed on DigitalOcean. I find it very inexpensive
     <div class="row">
       <div class="four columns">
 <a href="/series/2017/10/16/a-complete-beginners-guide-to-django-part-7.html">
-<img src="/media/series/beginners-guide/1.11/part-7/featured.jpg" alt="A Complete Beginner's Guide to Django - Part 7" title="A Complete Beginner's Guide to Django - Part 7">
+<img src="images/featured.jpg" alt="A Complete Beginner's Guide to Django - Part 7" title="A Complete Beginner's Guide to Django - Part 7">
 A Complete Beginner's Guide to Django - Part 7
 </a>
 </div>
 <div class="four columns">
 <a href="/tutorial/2017/05/23/how-to-deploy-a-django-application-on-rhel.html">
-<img src="/media/2017/05/featured-rhel.jpg" alt="How to Deploy a Django Application on RHEL 7" title="How to Deploy a Django Application on RHEL 7">
+<img src="images/featured-rhel.jpg" alt="How to Deploy a Django Application on RHEL 7" title="How to Deploy a Django Application on RHEL 7">
 How to Deploy a Django Application on RHEL 7
 </a>
 </div>
 <div class="four columns">
 <a href="/tutorial/2016/08/09/how-to-deploy-django-applications-on-heroku.html">
-<img src="/media/2016-08-09-how-to-deploy-django-applications-on-heroku/featured.jpg" alt="How to Deploy Django Applications on Heroku" title="How to Deploy Django Applications on Heroku">
+<img src="images/featured-heroku.jpg" alt="How to Deploy Django Applications on Heroku" title="How to Deploy Django Applications on Heroku">
 How to Deploy Django Applications on Heroku
 </a>
 </div>
