@@ -385,8 +385,9 @@ STATIC_ROOT = 'static/'
 <pre class="code-pre custom_prefix"><code langs=""><ul class="prefixed"><li class="line" prefix="(polls) $">nano ~/django-polls/mysite/settings.py
 </li></ul></code></pre>
 <p>Navigate down to the Static Files section we recently modified. Add the <code>AWS_S3_CUSTOM_DOMAIN</code> parameter to configure the <code>django-storages</code> plugin CDN endpoint and update the <code>STATIC_URL</code> parameter to use this new CDN endpoint:</p>
-<div class="code-label " title="~/django-polls/mysite/settings.py">~/django-polls/mysite/settings.py</div><pre class="code-pre "><code langs="">. . .
-
+<div class="code-label " title="~/django-polls/mysite/settings.py">~/django-polls/mysite/settings.py</div><pre class="code-pre "><code langs="">
+. . .
+```
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/2.1/howto/static-files/
 
