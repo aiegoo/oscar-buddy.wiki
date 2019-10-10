@@ -154,13 +154,13 @@
 
 <p>In the snippet below, there are a few commented out examples that demonstrate what these entries should look like:</p>
 <div class="code-label " title="~/django-polls/mysite/settings.py">~/django-polls/mysite/settings.py</div><pre class="code-pre "><code langs="">. . .
-
+```
 # The simplest case: just add the domain name(s) and IP addresses of your Django server
 # ALLOWED_HOSTS = [ 'example.com', '203.0.113.5']
 # To respond to 'example.com' and any subdomains, start the domain with a dot
 # ALLOWED_HOSTS = ['.example.com', '203.0.113.5']
 ALLOWED_HOSTS = ['<span class="highlight">your_server_domain_or_IP</span>', '<span class="highlight">second_domain_or_IP</span>', <span class="highlight">. . .</span>, 'localhost']
-
+```
 . . . 
 </code></pre>
 <p>Next, find the section of the file that configures database access.  It will start with <code>DATABASES</code>.  The configuration in the file is for a SQLite database.  We already created a PostgreSQL database for our project, so we need to adjust these settings.</p>
