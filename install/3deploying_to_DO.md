@@ -488,3 +488,5 @@ How to Deploy Django Applications on Heroku
 </div>
 
  </div>
+
+ [source](https://simpleisbetterthancomplex.com/tutorial/2016/10/14/how-to-deploy-to-digital-ocean.html)
