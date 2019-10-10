@@ -321,8 +321,9 @@ INSTALLED_APPS = [
 . . .
 </code></pre>
 <p>Scroll further down the file to the <code>STATIC_URL</code> we previously modified. We’ll now overwrite these values and append new <code>S3Boto3Storage</code> backend parameters. Delete the code you entered earlier, and add the following blocks, which include access and location information for your Space. Remember to replace the highlighted values here with your own information::</p>
-<div class="code-label " title="~/django-polls/mysite/settings.py">~/django-polls/mysite/settings.py</div><pre class="code-pre "><code langs="">. . .
-
+<div class="code-label " title="~/django-polls/mysite/settings.py">~/django-polls/mysite/settings.py</div><pre class="code-pre "><code langs="">
+. . .
+```
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/2.1/howto/static-files/
 
@@ -341,6 +342,7 @@ STATICFILES_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
 
 STATIC_URL = '{}/{}/'.format(AWS_S3_ENDPOINT_URL, AWS_LOCATION)
 STATIC_ROOT = 'static/'
+
 </code></pre>
 <p>We define the following configuration items:</p>
 
