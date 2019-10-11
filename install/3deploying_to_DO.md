@@ -400,7 +400,7 @@ with a new version, you can pull the code from GitHub and then restart the proce
 
 <p>Alright! At this point your application should be up and running! Open the web browser and access it:</p>
 
-<p><img src="/media/2016/10/urban-train-admin.png" alt="Urban Train Deployed"></p>
+<p><img src="images/urban-train-admin.png" alt="Urban Train Deployed"></p>
 
 <p>A final test I like to run is rebooting the machine and see if everything restarts automatically:</p>
 
