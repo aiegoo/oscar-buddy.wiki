@@ -321,7 +321,7 @@ autorestart=true
 redirect_stderr=true
 stdout_logfile=/home/urban/logs/gunicorn-error.log</code></pre></figure>
 
-<p>Reread Supervisor configuration files and make the new program available:</p>
+<p>Reread Supervisor configuration files and make the new program available:?????????????????</p>
 
 <figure class="highlight"><pre><code class="language-bash" data-lang="bash">sudo supervisorctl reread
 sudo supervisorctl update</code></pre></figure>
