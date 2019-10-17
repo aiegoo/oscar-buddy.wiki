@@ -1,10 +1,10 @@
 ## deploying to DO
-
+for heroku 3yrs old [tutorial:](https://simpleisbetterthancomplex.com/tutorial/2016/08/09/how-to-deploy-django-applications-on-heroku.html)
 <div class="card">
             
-  <h5 class="post-category">
+  <h5 class="post-category" markdown="1">
     
-      tutorial (for heroku 3yrs old tutorial: https://simpleisbetterthancomplex.com/tutorial/2016/08/09/how-to-deploy-django-applications-on-heroku.html)
+      tutorial
     
   </h5>
   <hr class="dashed">
