@@ -4,7 +4,7 @@
             
   <h5 class="post-category">
     
-      tutorial
+      tutorial (for heroku 3yrs old tutorial: https://simpleisbetterthancomplex.com/tutorial/2016/08/09/how-to-deploy-django-applications-on-heroku.html)
     
   </h5>
   <hr class="dashed">
