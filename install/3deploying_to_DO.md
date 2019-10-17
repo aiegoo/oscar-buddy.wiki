@@ -1,8 +1,8 @@
 ## deploying to DO
-
+for heroku 3yrs old [tutorial:](https://simpleisbetterthancomplex.com/tutorial/2016/08/09/how-to-deploy-django-applications-on-heroku.html)
 <div class="card">
             
-  <h5 class="post-category">
+  <h5 class="post-category" markdown="1">
     
       tutorial
     
@@ -321,7 +321,7 @@ autorestart=true
 redirect_stderr=true
 stdout_logfile=/home/urban/logs/gunicorn-error.log</code></pre></figure>
 
-<p>Reread Supervisor configuration files and make the new program available:</p>
+<p>Reread Supervisor configuration files and make the new program available:?????????????????</p>
 
 <figure class="highlight"><pre><code class="language-bash" data-lang="bash">sudo supervisorctl reread
 sudo supervisorctl update</code></pre></figure>
